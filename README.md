@@ -2,15 +2,17 @@
   <img src="assets/profile-banner.svg" alt="Sameer Ahmed G — Full-stack development, applied AI and embedded systems" width="100%"/>
 </div>
 
-# Sameer Ahmed G.
+## Hi, I'm Sameer.
 
 **B.Tech Information Technology student · Software developer · Project builder**
 
-I build software that connects practical problems with engineering — from web platforms and intelligent data pipelines to native Android apps, embedded controllers and scientific simulations.
+I like building things that do more than look good on a screen: applications that connect to hardware, extract insights from data and solve practical engineering problems.
 
-My interests span the full development lifecycle: designing systems, implementing features, validating behaviour, documenting decisions and preparing applications for release.
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=17&amp;duration=3500&amp;pause=1100&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=550&amp;lines=Building+full-stack+applications;Exploring+applied+AI+and+data+engineering;Connecting+software+with+embedded+systems" alt="Full-stack applications, applied AI, and embedded systems"/>
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sameer2007) [![Email](https://img.shields.io/badge/Email-Contact-34453B?style=flat-square&logo=gmail&logoColor=white)](mailto:sameerahmedg666@gmail.com) [![Repositories](https://img.shields.io/badge/GitHub-Explore%20projects-202A24?style=flat-square&logo=github&logoColor=white)](https://github.com/Samxxr007?tab=repositories) [![Portfolio source](https://img.shields.io/badge/Portfolio-Source-567442?style=flat-square)](https://github.com/Samxxr007/Sameer-Ahmed-G-Portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sameer2007) [![Email](https://img.shields.io/badge/Email-Contact-4338CA?style=flat-square&logo=gmail&logoColor=white)](mailto:sameerahmedg666@gmail.com) [![Repositories](https://img.shields.io/badge/GitHub-Explore%20projects-111B38?style=flat-square&logo=github&logoColor=white)](https://github.com/Samxxr007?tab=repositories) [![Portfolio source](https://img.shields.io/badge/Portfolio-Source-0E7490?style=flat-square)](https://github.com/Samxxr007/Sameer-Ahmed-G-Portfolio)
 
 [Selected work](#selected-work) · [More projects](#more-projects) · [Technical toolkit](#technical-toolkit) · [Engineering approach](#engineering-approach)
 
@@ -18,63 +20,58 @@ My interests span the full development lifecycle: designing systems, implementin
 
 ## Selected work
 
-A curated collection of recent projects demonstrating mobile engineering, full-stack systems, machine learning and simulation. Academic and hackathon projects are identified as prototypes rather than production deployments.
+Six highlighted projects across mobile engineering, full-stack systems, applied AI and simulation.
 
-### 01 · VoxRelay
-**Native Android / Embedded automation**
-
-A local-first voice-controlled companion for ESP32 relay and buzzer systems. Connects using Bluetooth Classic SPP, interprets supported speech commands locally and manages hardware acknowledgements, activity history and reconnection.
-
-`Kotlin` · `Jetpack Compose` · `Hilt` · `Room` · `ESP32` · `GitHub Actions`
-
-[Source code](https://github.com/Samxxr007/Voxrelay-Your-voice-Your-control) · [Download Android APK](https://github.com/Samxxr007/Voxrelay-Your-voice-Your-control/releases/latest) · [Build verification](https://github.com/Samxxr007/Voxrelay-Your-voice-Your-control/actions)
-
-### 02 · AeroSim
-**Scientific computing / Aircraft component digital twins**
-
-A research prototype that combines physics-based degradation modelling, historical component observations and inspection evidence to refine flight-by-flight component predictions. Includes interactive 3D visualisation and engineering what-if simulations.
-
-`Python` · `FastAPI` · `NumPy` · `SciPy` · `React` · `Three.js`
-
-[Explore project](https://github.com/Samxxr007/AEROSIM)
-
-*Research demonstration; not certified for aircraft maintenance or airworthiness decisions.*
-
-### 03 · SignalWeave
-**Data engineering / Product feedback intelligence**
-
-An analytical platform designed to transform customer feedback into product insights through ETL, dimensional warehousing, OLAP, sentiment analysis, clustering and association rule mining.
-
-`Python` · `FastAPI` · `PostgreSQL` · `Pandas` · `scikit-learn` · `React`
-
-[Explore project](https://github.com/Samxxr007/SignalWeave-Product-Feedback-Design-Intelligence-Platform)
-
-### 04 · ProcureFlow
-**Enterprise workflows / Software quality engineering**
-
-A procurement ERP and software testing prototype covering requisitions, approvals, purchasing and invoice workflows. Its quality lab explores stateful authorization testing, predictive regression selection and adaptive test execution.
-
-`TypeScript` · `React` · `Express` · `Prisma` · `FastAPI` · `Vitest`
-
-[Explore project](https://github.com/Samxxr007/ProcureFlow-Procurement-Purchase-Management-ERP)
-
-### 05 · WareSync
-**Distributed systems / Multi-agent robotics simulation**
-
-A decentralized autonomous mobile robot coordination simulation developed for Smart India Hackathon. Explores local safe-interval path planning, peer-to-peer intent negotiation and multi-agent contention through a 3D control room and comparative benchmarks.
-
-`TypeScript` · `React` · `Three.js` · `Web Workers` · `SIPP`
-
-[Explore project](https://github.com/Samxxr007/WareSync-SIH)
-
-### 06 · EntityForge
-**Applied machine learning / Entity resolution**
-
-A business-record matching engine developed for the Amazon ML Challenge. Explores multi-pass blocking, feature-based matching and cross-source entity resolution for noisy business records.
-
-`Python` · `Machine learning` · `Record linkage` · `Data preprocessing`
-
-[Explore project](https://github.com/Samxxr007/EntityForge-Business-Entity-Resolution-Engine)
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<img alt="MOBILE + IoT" src="https://img.shields.io/badge/01%20%2F%20MOBILE%20%2B%20IoT-22D3EE?style=flat-square&amp;labelColor=111B38"/>
+<h3><a href="https://github.com/Samxxr007/Voxrelay-Your-voice-Your-control">VoxRelay</a></h3>
+<p>Native Android voice control for ESP32, Bluetooth Classic, local history and hardware acknowledgements.</p>
+<p><code>Kotlin · Compose · ESP32</code></p>
+<p><a href="https://github.com/Samxxr007/Voxrelay-Your-voice-Your-control"><b>Explore repository →</b></a><br/><sub><a href="https://github.com/Samxxr007/Voxrelay-Your-voice-Your-control/releases/latest">Download APK</a> · <a href="https://github.com/Samxxr007/Voxrelay-Your-voice-Your-control/actions">CI builds</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<img alt="SCIENTIFIC COMPUTING" src="https://img.shields.io/badge/02%20%2F%20SCIENTIFIC%20COMPUTING-A78BFA?style=flat-square&amp;labelColor=111B38"/>
+<h3><a href="https://github.com/Samxxr007/AEROSIM">AeroSim</a></h3>
+<p>Aircraft-component digital twin research prototype using physical degradation models, inspection evidence and 3D flight simulation.</p>
+<p><code>Python · SciPy · Three.js</code></p>
+<p><a href="https://github.com/Samxxr007/AEROSIM"><b>Explore repository →</b></a><br/><sub>Research demonstration, not certified for maintenance.</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img alt="DATA ENGINEERING" src="https://img.shields.io/badge/03%20%2F%20DATA%20ENGINEERING-60A5FA?style=flat-square&amp;labelColor=111B38"/>
+<h3><a href="https://github.com/Samxxr007/SignalWeave-Product-Feedback-Design-Intelligence-Platform">SignalWeave</a></h3>
+<p>Product feedback analytics through ETL, dimensional warehousing, OLAP, sentiment analysis and data mining.</p>
+<p><code>FastAPI · PostgreSQL · React</code></p>
+<p><a href="https://github.com/Samxxr007/SignalWeave-Product-Feedback-Design-Intelligence-Platform"><b>Explore repository →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<img alt="ERP + SOFTWARE QA" src="https://img.shields.io/badge/04%20%2F%20ERP%20%2B%20SOFTWARE%20QA-FBBF24?style=flat-square&amp;labelColor=111B38"/>
+<h3><a href="https://github.com/Samxxr007/ProcureFlow-Procurement-Purchase-Management-ERP">ProcureFlow</a></h3>
+<p>Procurement ERP prototype with stateful authorization testing, predictive regression selection and adaptive test execution.</p>
+<p><code>TypeScript · Prisma · Vitest</code></p>
+<p><a href="https://github.com/Samxxr007/ProcureFlow-Procurement-Purchase-Management-ERP"><b>Explore repository →</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img alt="DISTRIBUTED SYSTEMS" src="https://img.shields.io/badge/05%20%2F%20DISTRIBUTED%20SYSTEMS-2DD4BF?style=flat-square&amp;labelColor=111B38"/>
+<h3><a href="https://github.com/Samxxr007/WareSync-SIH">WareSync</a></h3>
+<p>Smart India Hackathon robot fleet simulation with decentralized safe-interval path planning and peer-to-peer coordination.</p>
+<p><code>React · Three.js · SIPP</code></p>
+<p><a href="https://github.com/Samxxr007/WareSync-SIH"><b>Explore repository →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<img alt="APPLIED MACHINE LEARNING" src="https://img.shields.io/badge/06%20%2F%20APPLIED%20MACHINE%20LEARNING-C084FC?style=flat-square&amp;labelColor=111B38"/>
+<h3><a href="https://github.com/Samxxr007/EntityForge-Business-Entity-Resolution-Engine">EntityForge</a></h3>
+<p>Amazon ML Challenge business-record matching engine exploring multi-pass blocking and entity resolution.</p>
+<p><code>Python · ML · Record linkage</code></p>
+<p><a href="https://github.com/Samxxr007/EntityForge-Business-Entity-Resolution-Engine"><b>Explore repository →</b></a></p>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -97,6 +94,10 @@ A business-record matching engine developed for the Amazon ML Challenge. Explore
 ## Technical toolkit
 
 Technologies used across my projects, grouped by engineering domain.
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,kotlin,java,cpp,react,nodejs,fastapi,tailwind,postgres,mysql,firebase,androidstudio,arduino,git,github,githubactions&amp;perline=9&amp;theme=dark" alt="Selected technologies: TypeScript, JavaScript, Python, Kotlin, Java, C++, React, Node.js, FastAPI, Tailwind, PostgreSQL, MySQL, Firebase, Android Studio, Arduino, Git and GitHub Actions"/>
+</div>
 
 | Domain | Tools and technologies |
 | :--- | :--- |
@@ -123,9 +124,23 @@ I am developing my skills in reliable full-stack systems, native mobile developm
 
 ## GitHub activity
 
-My public repositories include independent projects, academic capstones, hackathon prototypes and coursework.
+<div align="center">
+  <img src="https://github.com/Samxxr007/Samxxr007/blob/output/github-contribution-grid-snake.svg?raw=true" alt="Animated snake visualisation of GitHub contributions" width="100%"/>
+</div>
 
-[Explore repositories](https://github.com/Samxxr007?tab=repositories) · [View GitHub contribution activity](https://github.com/Samxxr007)
+<details>
+<summary><b>Repository statistics and language distribution</b></summary>
+<br/>
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Samxxr007&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D142B&amp;title_color=67E8F9&amp;icon_color=A78BFA&amp;text_color=CBD5E1&amp;rank_icon=github" alt="GitHub account statistics" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samxxr007&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D142B&amp;title_color=67E8F9&amp;text_color=CBD5E1" alt="Public repository language distribution" width="49%"/>
+</p>
+<sub>Language distribution reflects repository code, not skill proficiency. External widgets may be temporarily unavailable.</sub>
+</details>
+
+[Explore repositories](https://github.com/Samxxr007?tab=repositories) · [View native GitHub contribution activity](https://github.com/Samxxr007)
+
+---
 
 ## Connect
 
@@ -140,5 +155,7 @@ I welcome discussions about software projects, technical collaboration and learn
 <div align="center">
 
 **Build with purpose. Validate with evidence. Improve through iteration.**
+
+<img src="assets/profile-footer.svg" alt="Animated cyan and violet circuit line" width="100%"/>
 
 </div>
