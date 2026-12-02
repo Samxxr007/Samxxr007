@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Sameer Ahmed G — developer portfolio</title>
+  <desc id="description">Full-stack applications, applied AI and embedded systems. A dark graphite editorial banner with a muted lime accent.</desc>
+  <rect width="1200" height="300" rx="18" fill="#101713"/>
+  <g fill="none" stroke="#34453b" stroke-width="1">
+    <path d="M920 0v300M1000 0v300M1080 0v300M1160 0v300M840 60h360M840 120h360M840 180h360M840 240h360"/>
+    <rect x="910" y="72" width="200" height="156" rx="12"/>
+    <path d="M910 150h-58m258 0h50M1010 72V35m0 193v36"/>
+  </g>
+  <g fill="none" stroke="#bde78b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M970 126l-28 24 28 24M1050 126l28 24-28 24M1027 113l-34 74"/>
+  </g>
+  <g fill="#bde78b"><circle cx="852" cy="150" r="4"/><circle cx="1160" cy="150" r="4"/><circle cx="1010" cy="35" r="4"/><circle cx="1010" cy="264" r="4"/></g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="52" y="55" fill="#bde78b" font-size="15" font-weight="700" letter-spacing="3">DEVELOPER PORTFOLIO / SAMXXR007</text>
+    <text x="52" y="128" fill="#f1f5ef" font-size="56" font-weight="700">Sameer Ahmed G.</text>
+    <text x="54" y="175" fill="#c0c9c1" font-size="23">Full-stack development · Applied AI · Embedded systems</text>
+    <path d="M54 200h730" stroke="#34453b"/>
+    <text x="54" y="238" fill="#bde78b" font-size="16" font-weight="700">BUILD</text>
+    <text x="132" y="238" fill="#66776c" font-size="16">/</text>
+    <text x="154" y="238" fill="#bde78b" font-size="16" font-weight="700">VALIDATE</text>
+    <text x="253" y="238" fill="#66776c" font-size="16">/</text>
+    <text x="275" y="238" fill="#bde78b" font-size="16" font-weight="700">ITERATE</text>
+    <text x="54" y="269" fill="#a8b6ad" font-size="14">Software, data and hardware — connected through engineering.</text>
+  </g>
+</svg>
