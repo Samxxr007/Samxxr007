@@ -1,26 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
-  <title id="title">Sameer Ahmed G — developer portfolio</title>
-  <desc id="description">Full-stack applications, applied AI and embedded systems. A dark graphite editorial banner with a muted lime accent.</desc>
-  <rect width="1200" height="300" rx="18" fill="#101713"/>
-  <g fill="none" stroke="#34453b" stroke-width="1">
-    <path d="M920 0v300M1000 0v300M1080 0v300M1160 0v300M840 60h360M840 120h360M840 180h360M840 240h360"/>
-    <rect x="910" y="72" width="200" height="156" rx="12"/>
-    <path d="M910 150h-58m258 0h50M1010 72V35m0 193v36"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+<title id="title">Sameer Ahmed G — software developer portfolio</title>
+<desc id="description">Midnight indigo developer banner with cyan and violet orbital animations. Full-stack development, applied AI and embedded systems.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0A1024"/><stop offset=".55" stop-color="#111B38"/><stop offset="1" stop-color="#211747"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE"/><stop offset=".55" stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#5366E8" stop-opacity=".23"/><stop offset="1" stop-color="#5366E8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7182BC" stroke-opacity=".10" stroke-width="1"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="360" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect x="710" width="490" height="360" fill="url(#grid)"/>
+  <circle cx="970" cy="180" r="225" fill="url(#halo)"/>
+  <path d="M770 55h84l32 32h78M1200 292h-89l-35-35h-70M785 314h87l42-42" fill="none" stroke="#6276B7" stroke-opacity=".35"/>
+  <circle cx="770" cy="55" r="3" fill="#22D3EE"/><circle cx="1111" cy="292" r="3" fill="#A78BFA"/>
+  <g transform="translate(974 180)">
+    <circle r="126" fill="none" stroke="#53628F" stroke-width="1" stroke-dasharray="3 7"/>
+    <circle r="101" fill="none" stroke="#3B4E82" stroke-width="1.3"/>
+    <circle r="77" fill="none" stroke="#5263A0" stroke-opacity=".5"/>
+    <g><circle cx="126" cy="0" r="5" fill="#22D3EE"/><circle cx="0" cy="-126" r="2.6" fill="#93C5FD"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/></g>
+    <g><path d="M-101 0 A101 101 0 0 1 0 -101" fill="none" stroke="#A78BFA" stroke-width="3" stroke-linecap="round"/><circle cx="0" cy="-101" r="4" fill="#DDD6FE"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/></g>
+    <rect x="-57" y="-57" width="114" height="114" rx="26" fill="#111B38" stroke="#5466A5" stroke-width="1.5"/>
+    <path d="M-23 -16L-41 0l18 16M23 -16L41 0 23 16M10 -26L-10 26" stroke="url(#accent)" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="66" stroke="#22D3EE" fill="none" stroke-opacity=".18"><animate attributeName="stroke-opacity" values=".12;.5;.12" dur="4s" repeatCount="indefinite"/></circle>
   </g>
-  <g fill="none" stroke="#bde78b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M970 126l-28 24 28 24M1050 126l28 24-28 24M1027 113l-34 74"/>
-  </g>
-  <g fill="#bde78b"><circle cx="852" cy="150" r="4"/><circle cx="1160" cy="150" r="4"/><circle cx="1010" cy="35" r="4"/><circle cx="1010" cy="264" r="4"/></g>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="52" y="55" fill="#bde78b" font-size="15" font-weight="700" letter-spacing="3">DEVELOPER PORTFOLIO / SAMXXR007</text>
-    <text x="52" y="128" fill="#f1f5ef" font-size="56" font-weight="700">Sameer Ahmed G.</text>
-    <text x="54" y="175" fill="#c0c9c1" font-size="23">Full-stack development · Applied AI · Embedded systems</text>
-    <path d="M54 200h730" stroke="#34453b"/>
-    <text x="54" y="238" fill="#bde78b" font-size="16" font-weight="700">BUILD</text>
-    <text x="132" y="238" fill="#66776c" font-size="16">/</text>
-    <text x="154" y="238" fill="#bde78b" font-size="16" font-weight="700">VALIDATE</text>
-    <text x="253" y="238" fill="#66776c" font-size="16">/</text>
-    <text x="275" y="238" fill="#bde78b" font-size="16" font-weight="700">ITERATE</text>
-    <text x="54" y="269" fill="#a8b6ad" font-size="14">Software, data and hardware — connected through engineering.</text>
+    <rect x="49" y="40" width="10" height="10" rx="2" fill="#22D3EE"/>
+    <text x="72" y="50" font-size="13" font-weight="700" letter-spacing="2.4" fill="#A5B4FC">ENGINEERING PORTFOLIO / SAMXXR007</text>
+    <text x="48" y="121" fill="#F4F7FF" font-size="58" font-weight="700" letter-spacing="-1.5">Sameer Ahmed G.</text>
+    <text x="51" y="164" fill="#C7D2FE" font-size="22">Full-stack development · Applied AI · Embedded systems</text>
+    <rect x="51" y="190" width="650" height="2" rx="1" fill="#34446E"/>
+    <rect x="51" y="190" width="195" height="2" rx="1" fill="url(#accent)"><animate attributeName="width" values="195;650;195" dur="7s" repeatCount="indefinite"/></rect>
+    <text x="51" y="230" font-size="15" fill="#E2E8F0">Building reliable software at the intersection of data, design and hardware.</text>
+    <g font-size="13" font-weight="700">
+      <rect x="51" y="259" width="151" height="35" rx="8" fill="#172D46" stroke="#28546B"/><text x="126.5" y="281" text-anchor="middle" fill="#67E8F9">FULL-STACK</text>
+      <rect x="214" y="259" width="132" height="35" rx="8" fill="#20284E" stroke="#4A5187"/><text x="280" y="281" text-anchor="middle" fill="#C7D2FE">DATA &amp; AI</text>
+      <rect x="358" y="259" width="161" height="35" rx="8" fill="#2C224D" stroke="#59467D"/><text x="438.5" y="281" text-anchor="middle" fill="#DDD6FE">MOBILE &amp; IoT</text>
+    </g>
+    <text x="51" y="330" font-size="12" letter-spacing="1.6" fill="#9CAED4">DESIGN  /  BUILD  /  VALIDATE  /  ITERATE</text>
+    <text x="1150" y="330" text-anchor="end" font-size="12" letter-spacing="1.3" fill="#A5B4FC">CODE + CURIOSITY</text>
   </g>
-</svg>
+</g></svg>
