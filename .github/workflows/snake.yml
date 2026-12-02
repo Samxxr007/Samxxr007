@@ -5,6 +5,9 @@ on:
     - cron: "0 */12 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -12,7 +15,7 @@ jobs:
       - uses: Platane/snk@v3
         with:
           github_user_name: Samxxr007
-          outputs: dist/github-contribution-grid-snake.svg
+          outputs: dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=%2322D3EE&color_dots=%23151E35,%232D3763,%234C5B9F,%237C83D9,%23A78BFA
 
       - uses: crazy-max/ghaction-github-pages@v3
         with:
